@@ -11,6 +11,7 @@ const CONFIG = {
 };
 
 const EXPERIENCES = [
+  { key: "hospital", title: "Hospital", file: "assets/grinker_greencare_hospital_torreon_quirofano_02.webp" },
   { key: "patrimonio", title: "PATRIMONIO CULTURAL", file: "assets/viewmetricamx_demo_360_patrimonio_cultural.jpg" },
   { key: "exterior", title: "EXTERIOR", file: "assets/viewmetricamx_demo_360_exterior.jpg" },
   { key: "restaurant", title: "RESTAURANT", file: "assets/viewmetricamx_demo_360_restaurant.jpg" },
